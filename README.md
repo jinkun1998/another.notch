@@ -3,6 +3,7 @@
 
 <p align="center">
   <img src="https://github.com/jinkun1998/another.notch/actions/workflows/cicd.yml/badge.svg" alt="Another Notch Build & Test" style="margin-right: 10px;" />
+  <a href="https://github.com/jinkun1998/another.notch/releases/latest"><img src="https://img.shields.io/github/v/release/jinkun1998/another.notch?color=2997ff" alt="Latest Release" style="margin-right: 10px;" /></a>
   <a href="https://github.com/jinkun1998/another.notch/releases"><img src="https://img.shields.io/github/downloads/jinkun1998/another.notch/total?color=338cf8" alt="Total Downloads" /></a>
 </p>
 
