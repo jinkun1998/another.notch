@@ -5,6 +5,17 @@
         <link>https://github.com/jinkun1998/another.notch/releases</link>
         <description>anotherNotch updates</description>
         <item>
+            <title>1.5.3</title>
+            <pubDate>Mon, 07 Dec 2026 07:47:06 +0000</pubDate>
+            <link>https://github.com/jinkun1998/another.notch/releases</link>
+            <sparkle:version>55</sparkle:version>
+            <sparkle:shortVersionString>1.5.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p><strong>Full Changelog</strong>: <a href="https://github.com/jinkun1998/another.notch/compare/v1.5.2...v1.5.3">https://github.com/jinkun1998/another.notch/compare/v1.5.2...v1.5.3</a></p>
+]]></description>
+            <enclosure url="https://github.com/jinkun1998/another.notch/releases/download/v1.5.3/anotherNotch.dmg" length="10082304" type="application/octet-stream" sparkle:edSignature="ZB2lUkDOWjS/+1mT8lZ9R7PbirUbI24UQ897YqGNUNq0sv9H7aUoK+3+kOljRuzBQcNMl3I3C14CKPxmr6Z0Aw=="/>
+        </item>
+        <item>
             <title>1.5.2</title>
             <pubDate>Mon, 07 Dec 2026 02:38:38 +0000</pubDate>
             <link>https://github.com/jinkun1998/another.notch/releases</link>
@@ -53,30 +64,6 @@
 <p><strong>Full Changelog</strong>: <a href="https://github.com/jinkun1998/another.notch/compare/v1.5.0...v1.5.1">https://github.com/jinkun1998/another.notch/compare/v1.5.0...v1.5.1</a></p>
 ]]></description>
             <enclosure url="https://github.com/jinkun1998/another.notch/releases/download/v1.5.1/anotherNotch.dmg" length="10075648" type="application/octet-stream" sparkle:edSignature="arqOIBzBbHPmpwF5ZYCvSibDz7da81+UxnL+tw8g5el67yO8LYZQVg5W1ADPnNasZ7gMjGMEdrvOeiqlGGzfDA=="/>
-        </item>
-        <item>
-            <title>1.5.0</title>
-            <pubDate>Thu, 05 Nov 2026 03:49:33 +0000</pubDate>
-            <link>https://github.com/jinkun1998/another.notch/releases</link>
-            <sparkle:version>52</sparkle:version>
-            <sparkle:shortVersionString>1.5.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<div class="markdown-heading"><h3 class="heading-element">What's Changed in v1.5.0</h3><a id="user-content-whats-changed-in-v150" class="anchor" aria-label="Permalink: What's Changed in v1.5.0" href="#whats-changed-in-v150"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<ul>
-<li>
-<strong>AirDrop Notch HUD</strong>: Added experimental iOS 17 Dynamic Island style AirDrop HUD in the notch with live incoming item preview thumbnail (78x78 pt), Accept/Decline actions, and iCloud auto-accept handling. Inherits notch spring open / smooth close animation and liquid glass radian.</li>
-<li>
-<strong>Multi-Chat Module</strong>: Added embedded messaging tab in notch supporting Messenger, Telegram, WhatsApp, Instagram, Discord, and Slack with multi-account isolation, 2-row sneak peek notifications, and Vietnamese IME compatibility (mkey, EVKey, OpenKey, GoTiengViet).</li>
-<li>
-<strong>Background Resource Management</strong>: WebKit DOM timer throttling and background process suppression reduce chat tab idle CPU usage to 0%. Muted chat tab audio to prevent hijacking Now Playing media controls.</li>
-<li>
-<strong>Fan Control Telemetry</strong>: Prioritized bundled SMC helper for accurate real-time temperature readouts and fixed auto-ramp loop CPU spike.</li>
-<li>
-<strong>Dependencies</strong>: Bumped Sparkle to 2.10.1, swift-collections to 1.7.5, and swift-syntax to 604.0.0.</li>
-</ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/jinkun1998/another.notch/compare/v1.4.1...v1.5.0">https://github.com/jinkun1998/another.notch/compare/v1.4.1...v1.5.0</a></p>
-]]></description>
-            <enclosure url="https://github.com/jinkun1998/another.notch/releases/download/v1.5.0/anotherNotch.dmg" length="9912249" type="application/octet-stream" sparkle:edSignature="ZkPenGAjpq/E60vfpoH9x+Oz0T3/gTmjVuiRgd1+p8OY/6WX5+QjFid0f/p9PPF4p/cbd2oVZXtn+ThnBZdLDw=="/>
         </item>
         <item>
             <title>1.5.0-beta6</title>
