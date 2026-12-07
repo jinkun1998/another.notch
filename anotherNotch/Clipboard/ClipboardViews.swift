@@ -10,10 +10,13 @@ struct ClipboardHistoryView: View {
     @State private var selectedEntryID: ClipboardEntry.ID?
     @State private var isClearHovered = false
     @State private var isConfirmingClear = false
-    @FocusState private var isClearFocused: Bool
 
     private var filteredEntries: [ClipboardEntry] {
         ClipboardEntrySearch.results(for: searchQuery, in: store.entries, mode: searchMode)
+    }
+
+    private var hasClearableEntries: Bool {
+        store.hasUnpinnedEntries
     }
 
     var body: some View {
@@ -73,11 +76,19 @@ struct ClipboardHistoryView: View {
                 .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .top)
             }
         }
-        .contentShape(Rectangle())
-        .simultaneousGesture(TapGesture().onEnded {
-            resetClearConfirmation()
-        })
+        .background {
+            Color.clear
+                .contentShape(Rectangle())
+                .onTapGesture {
+                    resetClearConfirmation()
+                }
+        }
         .onChange(of: searchQuery) { _, _ in resetClearConfirmation() }
+        .onChange(of: hasClearableEntries) { _, hasClearable in
+            if !hasClearable {
+                resetClearConfirmation()
+            }
+        }
         .onDisappear { resetClearConfirmation() }
         .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .top)
     }
@@ -118,6 +129,9 @@ struct ClipboardHistoryView: View {
             RoundedRectangle(cornerRadius: 10, style: .continuous)
                 .strokeBorder(Color.white.opacity(0.08), lineWidth: 1)
         }
+        .simultaneousGesture(TapGesture().onEnded {
+            resetClearConfirmation()
+        })
     }
 
     private var clearButton: some View {
@@ -128,31 +142,25 @@ struct ClipboardHistoryView: View {
                     .fixedSize(horizontal: true, vertical: false)
             }
             .font(.caption.weight(.medium))
-            .foregroundStyle(isConfirmingClear ? .white : (store.entries.isEmpty ? Color.secondary.opacity(0.4) : .red))
+            .foregroundStyle(isConfirmingClear ? .white : (!hasClearableEntries ? Color.secondary.opacity(0.4) : .red))
             .padding(.horizontal, isConfirmingClear ? 12 : 10)
             .frame(height: 32)
             .background(
                 isConfirmingClear
                     ? Color.red
-                    : isClearHovered && !store.entries.isEmpty ? Color.red.opacity(0.16) : Color.red.opacity(0.08),
+                    : isClearHovered && hasClearableEntries ? Color.red.opacity(0.16) : Color.red.opacity(0.08),
                 in: Capsule()
             )
-            .overlay(Capsule().stroke(Color.red.opacity(isConfirmingClear || store.entries.isEmpty ? 0 : 0.25)))
+            .overlay(Capsule().stroke(Color.red.opacity(isConfirmingClear || !hasClearableEntries ? 0 : 0.25)))
             .contentShape(Capsule())
         }
         .buttonStyle(.plain)
-        .disabled(store.entries.isEmpty)
-        .focused($isClearFocused)
+        .disabled(!hasClearableEntries)
         .onHover { hovering in
             withAnimation(.easeOut(duration: 0.12)) {
                 isClearHovered = hovering
             }
             if !hovering {
-                resetClearConfirmation()
-            }
-        }
-        .onChange(of: isClearFocused) { _, focused in
-            if !focused {
                 resetClearConfirmation()
             }
         }
@@ -165,9 +173,9 @@ struct ClipboardHistoryView: View {
         withAnimation(.spring(response: 0.28, dampingFraction: 0.74)) {
             guard isConfirmingClear else {
                 isConfirmingClear = true
-                isClearFocused = true
                 return
             }
+            selectedEntryID = nil
             store.clear()
             isConfirmingClear = false
         }

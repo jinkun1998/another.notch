@@ -1905,6 +1905,7 @@ struct About: View {
 }
 
 struct ClipboardSettings: View {
+    @ObservedObject private var clipboardStore = ClipboardHistoryStore.shared
     @Default(.clipboardHistoryEnabled) private var enabled
     @Default(.clipboardHistoryLimit) private var historyLimit
     @Default(.clipboardImageLimitMB) private var imageLimitMB
@@ -1975,9 +1976,10 @@ struct ClipboardSettings: View {
 
             Section {
                 Button("Clear History", role: .destructive) {
-                    ClipboardHistoryStore.shared.clear()
+                    clipboardStore.clear()
                 }
-                .foregroundStyle(.red)
+                .foregroundStyle(clipboardStore.hasUnpinnedEntries ? .red : .secondary)
+                .disabled(!clipboardStore.hasUnpinnedEntries)
             }
             .disabled(!enabled)
         }

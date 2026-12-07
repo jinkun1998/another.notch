@@ -319,10 +319,15 @@ final class ClipboardHistoryStore: ObservableObject {
         persist()
     }
 
+    var hasUnpinnedEntries: Bool {
+        entries.contains { !$0.isPinned }
+    }
+
     func clear() {
         let unpinned = entries.filter { !$0.isPinned }
         unpinned.forEach { removeImageFile(for: $0) }
         entries.removeAll { !$0.isPinned }
+        hudTask?.cancel()
         hudEntry = nil
         persist()
     }
