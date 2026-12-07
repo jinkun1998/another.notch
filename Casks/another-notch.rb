@@ -1,6 +1,6 @@
 cask "another-notch" do
-  version "1.5.3"
-  sha256 "1cb2d884a9f64d462a1d1b1a72c7fa1fe2e71ee8512f9fbf50de6a17e965558a"
+  version "1.5.4"
+  sha256 "488a4c76404f10689f6360e11ae2297f497025c21a0702a7d9500fdcb327e629"
 
   url "https://github.com/jinkun1998/another.notch/releases/download/v#{version}/anotherNotch.dmg"
   name "anotherNotch"
