@@ -5,6 +5,28 @@
         <link>https://github.com/jinkun1998/another.notch/releases</link>
         <description>anotherNotch updates</description>
         <item>
+            <title>1.5.2</title>
+            <pubDate>Mon, 07 Dec 2026 02:38:38 +0000</pubDate>
+            <link>https://github.com/jinkun1998/another.notch/releases</link>
+            <sparkle:version>54</sparkle:version>
+            <sparkle:shortVersionString>1.5.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<ul>
+<li>build(deps): bump pyobjc-framework-quartz from 13.0 to 13.1 in /Configuration/dmg by @dependabot[bot] in <a href="https://github.com/jinkun1998/another.notch/pull/126">https://github.com/jinkun1998/another.notch/pull/126</a>
+</li>
+<li>build(deps): bump pyobjc-core from 13.0 to 13.1 in /Configuration/dmg by @dependabot[bot] in <a href="https://github.com/jinkun1998/another.notch/pull/127">https://github.com/jinkun1998/another.notch/pull/127</a>
+</li>
+<li>build(deps): bump pyobjc-framework-cocoa from 13.0 to 13.1 in /Configuration/dmg by @dependabot[bot] in <a href="https://github.com/jinkun1998/another.notch/pull/128">https://github.com/jinkun1998/another.notch/pull/128</a>
+</li>
+<li>build(deps): bump github.com/apple/swift-collections from 1.7.6 to 1.7.7 by @dependabot[bot] in <a href="https://github.com/jinkun1998/another.notch/pull/131">https://github.com/jinkun1998/another.notch/pull/131</a>
+</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/jinkun1998/another.notch/compare/v1.5.1...v1.5.2">https://github.com/jinkun1998/another.notch/compare/v1.5.1...v1.5.2</a></p>
+]]></description>
+            <enclosure url="https://github.com/jinkun1998/another.notch/releases/download/v1.5.2/anotherNotch.dmg" length="10080768" type="application/octet-stream" sparkle:edSignature="xK4DCXJSm4+6VyYKdx+KM7mz/2S30rxvfGcrXxleM7fOdgxf5aBLUk64XR7+Hnyk1UTcl5VIc8eIoSXdLyLLAg=="/>
+        </item>
+        <item>
             <title>1.5.1</title>
             <pubDate>Mon, 23 Nov 2026 09:33:17 +0000</pubDate>
             <link>https://github.com/jinkun1998/another.notch/releases</link>
@@ -77,26 +99,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://github.com/jinkun1998/another.notch/releases/download/v1.5.0-beta6/anotherNotch.dmg" length="9912194" type="application/octet-stream" sparkle:edSignature="6uSzx75C14ASlWzvd1zOOP6x+Ivaeky2EECZlYcm/lFzN946hTjYVIlfuwFOzmAcNj4d1Xin5+4fzbcP0G0BBA=="/>
-        </item>
-        <item>
-            <title>1.4.1</title>
-            <pubDate>Sun, 25 Oct 2026 08:05:40 +0000</pubDate>
-            <link>https://github.com/jinkun1998/another.notch/releases</link>
-            <sparkle:version>42</sparkle:version>
-            <sparkle:shortVersionString>1.4.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<div class="markdown-heading"><h3 class="heading-element">Changes in v1.4.1 (Hotfix)</h3><a id="user-content-changes-in-v141-hotfix" class="anchor" aria-label="Permalink: Changes in v1.4.1 (Hotfix)" href="#changes-in-v141-hotfix"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<ul>
-<li>
-<strong>Lock Screen Idle Detection</strong>: Automatically hides lock screen music widget when avatar and password prompt go idle or screensaver starts; restores widget when user interacts.</li>
-<li>
-<strong>Instant Unlock Fade</strong>: Fades out lock screen widget immediately upon authentication (<code>com.apple.screenunlock.success</code> and <code>shieldWindowLowered</code>), eliminating post-unlock delay and desktop lingering.</li>
-<li>
-<strong>Documentation</strong>: Added total downloads badge to README.</li>
-</ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/jinkun1998/another.notch/compare/v1.4.0...v1.4.1">https://github.com/jinkun1998/another.notch/compare/v1.4.0...v1.4.1</a></p>
-]]></description>
-            <enclosure url="https://github.com/jinkun1998/another.notch/releases/download/v1.4.1/anotherNotch.dmg" length="9517574" type="application/octet-stream" sparkle:edSignature="NS7xmgVe5cnIj3ZWVR/MwZunGCvg0c6WXj36g2hz/39A6W2cTQzSgCRMPlDHSINeAJi+ryjQCUQ5HbdMpjhVCw=="/>
         </item>
     </channel>
 </rss>
