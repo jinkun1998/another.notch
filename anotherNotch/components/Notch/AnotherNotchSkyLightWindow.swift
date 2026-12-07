@@ -117,8 +117,15 @@ class AnotherNotchSkyLightWindow: NSPanel {
     override var canBecomeMain: Bool { true }
     override var acceptsFirstResponder: Bool { true }
 
+    // Activating the app (or switching to .regular) makes macOS jump away from a
+    // full-screen Space. Only the Chat tab needs real app activation.
+    private var requiresAppActivation: Bool {
+        MainActor.assumeIsolated { AnotherNotchViewCoordinator.shared.currentView == .chat }
+    }
+
     override func becomeKey() {
         super.becomeKey()
+        guard requiresAppActivation else { return }
         if NSApp.activationPolicy() != .regular {
             NSApp.setActivationPolicy(.regular)
         }
@@ -129,7 +136,7 @@ class AnotherNotchSkyLightWindow: NSPanel {
 
     override func sendEvent(_ event: NSEvent) {
         if event.type == .leftMouseDown || event.type == .rightMouseDown {
-            if !NSApp.isActive {
+            if requiresAppActivation, !NSApp.isActive {
                 NSApp.activate(ignoringOtherApps: true)
             }
             if !isKeyWindow {

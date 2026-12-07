@@ -175,7 +175,8 @@ class AnotherNotchViewModel: NSObject, ObservableObject {
         if let window = NSApp.windows.first(where: { $0 is AnotherNotchSkyLightWindow }) {
             window.makeKeyAndOrderFront(nil)
         }
-        if !NSApp.isActive {
+        // Activating the app would switch away from a full-screen Space; only Chat needs it.
+        if coordinator.currentView == .chat, !NSApp.isActive {
             NSApp.activate(ignoringOtherApps: true)
         }
         if coordinator.currentView == .chat {

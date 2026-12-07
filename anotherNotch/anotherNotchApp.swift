@@ -275,7 +275,7 @@ class AppDelegate: NSObject, NSApplicationDelegate {
     private func createAnotherNotchWindow(for screen: NSScreen, with viewModel: AnotherNotchViewModel) -> NSWindow {
         let size = notchWindowSize(screenUUID: viewModel.screenUUID)
         let rect = NSRect(x: 0, y: 0, width: size.width, height: size.height)
-        let styleMask: NSWindow.StyleMask = [.borderless, .utilityWindow, .hudWindow]
+        let styleMask: NSWindow.StyleMask = [.borderless, .utilityWindow, .hudWindow, .nonactivatingPanel]
         
         let window = AnotherNotchSkyLightWindow(contentRect: rect, styleMask: styleMask, backing: .buffered, defer: false)
         let containerView = AnotherNotchFileDropContainerView(frame: rect)
