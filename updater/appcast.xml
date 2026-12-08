@@ -5,6 +5,17 @@
         <link>https://github.com/jinkun1998/another.notch/releases</link>
         <description>anotherNotch updates</description>
         <item>
+            <title>1.5.5</title>
+            <pubDate>Tue, 08 Dec 2026 01:44:29 +0000</pubDate>
+            <link>https://github.com/jinkun1998/another.notch/releases</link>
+            <sparkle:version>57</sparkle:version>
+            <sparkle:shortVersionString>1.5.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p><strong>Full Changelog</strong>: <a href="https://github.com/jinkun1998/another.notch/compare/v1.5.4...v1.5.5">https://github.com/jinkun1998/another.notch/compare/v1.5.4...v1.5.5</a></p>
+]]></description>
+            <enclosure url="https://github.com/jinkun1998/another.notch/releases/download/v1.5.5/anotherNotch.dmg" length="10158592" type="application/octet-stream" sparkle:edSignature="dGQy3fo6bAZqofqXgqtK/wXjCMI3/vALmrDfro5e3rPGSb38ERvJsS3ES7V/Rpx3qU/npZAlbp09sk4bYEvLBA=="/>
+        </item>
+        <item>
             <title>1.5.4</title>
             <pubDate>Mon, 07 Dec 2026 09:04:59 +0000</pubDate>
             <link>https://github.com/jinkun1998/another.notch/releases</link>
@@ -34,28 +45,6 @@
             <description><![CDATA[<p><strong>Full Changelog</strong>: <a href="https://github.com/jinkun1998/another.notch/compare/v1.5.2...v1.5.3">https://github.com/jinkun1998/another.notch/compare/v1.5.2...v1.5.3</a></p>
 ]]></description>
             <enclosure url="https://github.com/jinkun1998/another.notch/releases/download/v1.5.3/anotherNotch.dmg" length="10082304" type="application/octet-stream" sparkle:edSignature="ZB2lUkDOWjS/+1mT8lZ9R7PbirUbI24UQ897YqGNUNq0sv9H7aUoK+3+kOljRuzBQcNMl3I3C14CKPxmr6Z0Aw=="/>
-        </item>
-        <item>
-            <title>1.5.2</title>
-            <pubDate>Mon, 07 Dec 2026 02:38:38 +0000</pubDate>
-            <link>https://github.com/jinkun1998/another.notch/releases</link>
-            <sparkle:version>54</sparkle:version>
-            <sparkle:shortVersionString>1.5.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<ul>
-<li>build(deps): bump pyobjc-framework-quartz from 13.0 to 13.1 in /Configuration/dmg by @dependabot[bot] in <a href="https://github.com/jinkun1998/another.notch/pull/126">https://github.com/jinkun1998/another.notch/pull/126</a>
-</li>
-<li>build(deps): bump pyobjc-core from 13.0 to 13.1 in /Configuration/dmg by @dependabot[bot] in <a href="https://github.com/jinkun1998/another.notch/pull/127">https://github.com/jinkun1998/another.notch/pull/127</a>
-</li>
-<li>build(deps): bump pyobjc-framework-cocoa from 13.0 to 13.1 in /Configuration/dmg by @dependabot[bot] in <a href="https://github.com/jinkun1998/another.notch/pull/128">https://github.com/jinkun1998/another.notch/pull/128</a>
-</li>
-<li>build(deps): bump github.com/apple/swift-collections from 1.7.6 to 1.7.7 by @dependabot[bot] in <a href="https://github.com/jinkun1998/another.notch/pull/131">https://github.com/jinkun1998/another.notch/pull/131</a>
-</li>
-</ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/jinkun1998/another.notch/compare/v1.5.1...v1.5.2">https://github.com/jinkun1998/another.notch/compare/v1.5.1...v1.5.2</a></p>
-]]></description>
-            <enclosure url="https://github.com/jinkun1998/another.notch/releases/download/v1.5.2/anotherNotch.dmg" length="10080768" type="application/octet-stream" sparkle:edSignature="xK4DCXJSm4+6VyYKdx+KM7mz/2S30rxvfGcrXxleM7fOdgxf5aBLUk64XR7+Hnyk1UTcl5VIc8eIoSXdLyLLAg=="/>
         </item>
         <item>
             <title>1.5.0-beta6</title>
