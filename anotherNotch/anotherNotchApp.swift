@@ -576,14 +576,20 @@ class AppDelegate: NSObject, NSApplicationDelegate {
             || !UserDefaults.standard.bool(forKey: Self.onboardingCompletedKey)
 
         if shouldShowOnboarding {
+            AnotherAppsFamily.markCurrentVersionSeen()
             showOnboardingWindow()
             coordinator.helloAnimationRunning = true
             playWelcomeSound()
         } else if MusicManager.shared.isNowPlayingDeprecated
             && Defaults[.mediaController] == .nowPlaying
         {
+            AnotherAppsFamily.markCurrentVersionSeen()
             DispatchQueue.main.async {
                 self.showOnboardingWindow(step: .musicPermission)
+            }
+        } else if AnotherAppsFamily.shouldShowPostUpdateInvite() {
+            DispatchQueue.main.asyncAfter(deadline: .now() + 0.8) { [weak self] in
+                self?.showAnotherAppsFamilyWindow()
             }
         }
 
@@ -758,6 +764,38 @@ class AppDelegate: NSObject, NSApplicationDelegate {
         NSApp.activate(ignoringOtherApps: true)
         onboardingWindowController?.window?.makeKeyAndOrderFront(nil)
         onboardingWindowController?.window?.orderFrontRegardless()
+    }
+
+    private func showAnotherAppsFamilyWindow() {
+        if whatsNewWindow == nil {
+            let window = NSWindow(
+                contentRect: NSRect(x: 0, y: 0, width: 440, height: 560),
+                styleMask: [.titled, .closable, .fullSizeContentView],
+                backing: .buffered,
+                defer: false
+            )
+            window.center()
+            window.title = "Another Apps Family"
+            window.isOpaque = false
+            window.backgroundColor = .clear
+            window.titlebarAppearsTransparent = true
+            window.titleVisibility = .hidden
+            window.isRestorable = false
+            window.isReleasedWhenClosed = false
+            window.identifier = NSUserInterfaceItemIdentifier("AnotherAppsFamilyWindow")
+            window.contentView = NSHostingView(
+                rootView: AnotherAppsFamilyPopupView { [weak self, weak window] in
+                    window?.orderOut(nil)
+                    window?.close()
+                    self?.whatsNewWindow = nil
+                }
+            )
+            self.whatsNewWindow = window
+        }
+
+        NSApp.activate(ignoringOtherApps: true)
+        whatsNewWindow?.makeKeyAndOrderFront(nil)
+        whatsNewWindow?.orderFrontRegardless()
     }
 
     private func showOnboardingAfterWelcomeAnimation() {

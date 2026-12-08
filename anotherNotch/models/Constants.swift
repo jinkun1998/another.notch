@@ -358,4 +358,5 @@ extension Defaults.Keys {
     static let chatPageZoom = Key<Double>("chatPageZoom", default: 0.9)
 
     static let didClearLegacyURLCacheV1 = Key<Bool>("didClearLegacyURLCache_v1", default: false)
+    static let suppressAnotherAppsFamilyInvite = Key<Bool>("suppressAnotherAppsFamilyInvite", default: false)
 }
