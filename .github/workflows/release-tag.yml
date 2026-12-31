@@ -85,10 +85,36 @@ jobs:
             if [[ "$IS_PRERELEASE" == "true" ]]; then
               RELEASE_FLAGS=(--prerelease)
             fi
+            PREV_TAG="$(git describe --tags --abbrev=0 "${TAG}^" 2>/dev/null || true)"
+            if [[ -n "$PREV_TAG" ]]; then
+              DIRECT_COMMITS="$(git log --no-merges --first-parent "${PREV_TAG}..${TAG}" --pretty=format:"* %s" \
+                | grep -vE '^\* (Update appcast for |Update Homebrew Cask for )' \
+                | grep -vE '\(#[0-9]+\)$' || true)"
+              GENERATED_NOTES="$(gh api "repos/${GH_REPO}/releases/generate-notes" \
+                -f tag_name="$TAG" \
+                -f previous_tag_name="$PREV_TAG" \
+                --jq .body 2>/dev/null || true)"
+            else
+              DIRECT_COMMITS=""
+              GENERATED_NOTES="$(gh api "repos/${GH_REPO}/releases/generate-notes" \
+                -f tag_name="$TAG" \
+                --jq .body 2>/dev/null || true)"
+            fi
+
+            if [[ -n "$DIRECT_COMMITS" ]]; then
+              if [[ -n "$GENERATED_NOTES" ]]; then
+                RELEASE_NOTES="$(printf '## Highlights\n%s\n\n%s' "$DIRECT_COMMITS" "$GENERATED_NOTES")"
+              else
+                RELEASE_NOTES="$(printf '## What'\''s Changed\n%s' "$DIRECT_COMMITS")"
+              fi
+            else
+              RELEASE_NOTES="$GENERATED_NOTES"
+            fi
+
             gh release create "$TAG" Release/anotherNotch.dmg \
               --verify-tag \
               --title "$TAG" \
-              --generate-notes \
+              --notes "$RELEASE_NOTES" \
               "${RELEASE_FLAGS[@]}"
           fi
 
