@@ -5,6 +5,28 @@
         <link>https://github.com/jinkun1998/another.notch/releases</link>
         <description>anotherNotch updates</description>
         <item>
+            <title>1.5.6</title>
+            <pubDate>Thu, 31 Dec 2026 02:39:46 +0000</pubDate>
+            <link>https://github.com/jinkun1998/another.notch/releases</link>
+            <sparkle:version>58</sparkle:version>
+            <sparkle:shortVersionString>1.5.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<ul>
+<li>build(deps): bump the codeql-action group with 2 updates by @dependabot[bot] in <a href="https://github.com/jinkun1998/another.notch/pull/132">https://github.com/jinkun1998/another.notch/pull/132</a>
+</li>
+<li>build(deps): bump the codeql-action group with 2 updates by @dependabot[bot] in <a href="https://github.com/jinkun1998/another.notch/pull/133">https://github.com/jinkun1998/another.notch/pull/133</a>
+</li>
+<li>build(deps): bump actions/upload-pages-artifact from 5.0.0 to 5.0.1 by @dependabot[bot] in <a href="https://github.com/jinkun1998/another.notch/pull/134">https://github.com/jinkun1998/another.notch/pull/134</a>
+</li>
+<li>build(deps): bump github.com/sparkle-project/sparkle from 2.10.1 to 2.11.1 by @dependabot[bot] in <a href="https://github.com/jinkun1998/another.notch/pull/137">https://github.com/jinkun1998/another.notch/pull/137</a>
+</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/jinkun1998/another.notch/compare/v1.5.5...v1.5.6">https://github.com/jinkun1998/another.notch/compare/v1.5.5...v1.5.6</a></p>
+]]></description>
+            <enclosure url="https://github.com/jinkun1998/another.notch/releases/download/v1.5.6/anotherNotch.dmg" length="10167296" type="application/octet-stream" sparkle:edSignature="sMlERymxApm0iljWneHZirJvi0X/ni01c3XtqjBtNche0KIVhxnJGCLWOogc47aKWxvuzKLwxRQBBg0l40phAA=="/>
+        </item>
+        <item>
             <title>1.5.5</title>
             <pubDate>Tue, 08 Dec 2026 01:44:29 +0000</pubDate>
             <link>https://github.com/jinkun1998/another.notch/releases</link>
@@ -34,17 +56,6 @@
 <p><strong>Full Changelog</strong>: <a href="https://github.com/jinkun1998/another.notch/compare/v1.5.3...v1.5.4">https://github.com/jinkun1998/another.notch/compare/v1.5.3...v1.5.4</a></p>
 ]]></description>
             <enclosure url="https://github.com/jinkun1998/another.notch/releases/download/v1.5.4/anotherNotch.dmg" length="10095104" type="application/octet-stream" sparkle:edSignature="CiAIoqpNyHQxanTm9jVF1J2UjixXR7Ch3Qdfy1Nrmpiv3aXuthnTJO0sZmLa0PEB/3cXLrrCzr7LhWGe24OqCQ=="/>
-        </item>
-        <item>
-            <title>1.5.3</title>
-            <pubDate>Mon, 07 Dec 2026 07:47:06 +0000</pubDate>
-            <link>https://github.com/jinkun1998/another.notch/releases</link>
-            <sparkle:version>55</sparkle:version>
-            <sparkle:shortVersionString>1.5.3</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<p><strong>Full Changelog</strong>: <a href="https://github.com/jinkun1998/another.notch/compare/v1.5.2...v1.5.3">https://github.com/jinkun1998/another.notch/compare/v1.5.2...v1.5.3</a></p>
-]]></description>
-            <enclosure url="https://github.com/jinkun1998/another.notch/releases/download/v1.5.3/anotherNotch.dmg" length="10082304" type="application/octet-stream" sparkle:edSignature="ZB2lUkDOWjS/+1mT8lZ9R7PbirUbI24UQ897YqGNUNq0sv9H7aUoK+3+kOljRuzBQcNMl3I3C14CKPxmr6Z0Aw=="/>
         </item>
         <item>
             <title>1.5.0-beta6</title>
