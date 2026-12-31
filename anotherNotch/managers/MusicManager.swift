@@ -160,6 +160,27 @@ class MusicManager: ObservableObject {
             }
             .store(in: &cancellables)
 
+        Defaults.publisher(.requireTitleAndArtist)
+            .dropFirst()
+            .sink { [weak self] change in
+                guard let self else { return }
+                Task { @MainActor in
+                    if change.newValue {
+                        let trimmedTitle = self.songTitle.trimmingCharacters(in: .whitespacesAndNewlines)
+                        let trimmedArtist = self.artistName.trimmingCharacters(in: .whitespacesAndNewlines)
+                        if trimmedTitle.isEmpty || trimmedArtist.isEmpty {
+                            withAnimation(.smooth) {
+                                self.isPlaying = false
+                                self.updateIdleState(state: false)
+                            }
+                        }
+                    } else {
+                        self.forceUpdate()
+                    }
+                }
+            }
+            .store(in: &cancellables)
+
         Task { @MainActor in
             do {
                 self.isNowPlayingDeprecated = try await self.mediaChecker.checkDeprecationStatus()
@@ -266,6 +287,14 @@ class MusicManager: ObservableObject {
             || lowerTitle.contains("discord")
             || lowerTitle.contains("slack") {
             return
+        }
+
+        if Defaults[.requireTitleAndArtist] {
+            let trimmedTitle = state.title.trimmingCharacters(in: .whitespacesAndNewlines)
+            let trimmedArtist = state.artist.trimmingCharacters(in: .whitespacesAndNewlines)
+            if trimmedTitle.isEmpty || trimmedArtist.isEmpty {
+                return
+            }
         }
 
         let playbackStarted = state.isPlaying && !self.isPlaying

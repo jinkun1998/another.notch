@@ -1467,6 +1467,14 @@ struct Media: View {
 
             Section {
                 Toggle("Show sneak peek on playback changes", isOn: $enableSneakPeek)
+                Defaults.Toggle(key: .requireTitleAndArtist) {
+                    VStack(alignment: .leading, spacing: 2) {
+                        Text("Intelligent Music Focus")
+                        Text("Automatically filter out chat clips and temporary audio so only real music appears in your notch.")
+                            .font(.caption)
+                            .foregroundStyle(.secondary)
+                    }
+                }
                 LiquidGlassSegmentedPicker(
                     "Sneak Peek Style",
                     selection: $sneakPeekStyles,
